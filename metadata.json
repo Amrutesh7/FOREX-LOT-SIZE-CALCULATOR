@@ -1,0 +1,6 @@
+{
+  "name": "Universal Forex Lot Size Calculator",
+  "description": "Professional, accurate forex position size & risk calculator supporting multi-currency conversion, JPY pairs, contract sizes, leverage margin checks, and detailed calculation breakdowns.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
